@@ -92,6 +92,10 @@ export const ny2027Offer = {
   kicker: 'Exclusive New Year offer',
   headline: "Let's celebrate beautifully in 2027.",
   offer: '15% OFF — Up to $750 in savings',
+  offerFigure: '15% OFF',
+  offerLabel: 'Up to $750 in savings',
+  bookingDeadline: 'January 15, 2027 (Toronto time).',
+  agreementDeadline: 'January 31, 2027 (Toronto time).',
   supportingCopy:
     "Enjoy an exclusive New Year benefit on selected event planning, design and coordination services. Let's explore how we can bring your celebration to life.",
   eligibilitySummary:

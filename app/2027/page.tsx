@@ -160,8 +160,10 @@ export default function NewYear2027Page() {
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
-            <p className="ny-closing">{ny2027Copy.closing}</p>
-            <p className="ny-signature ny-display">{siteConfig.name}</p>
+            <div className="ny-signoff">
+              <p className="ny-closing">{ny2027Copy.closing}</p>
+              <p className="ny-signature ny-display">{siteConfig.name}</p>
+            </div>
 
             <div className="ny-actions" aria-label="Relationship actions">
               <SaveContactButton vcard={vcard} filename={getVcardFilename()} />

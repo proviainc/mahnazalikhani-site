@@ -67,33 +67,43 @@ export default function NewYear2027Page() {
     <CampaignShell>
       <div className="ny-page">
         <section className="ny-hero" aria-labelledby="ny-heading">
-          <svg className="ny-floral ny-floral-tr" viewBox="0 0 220 220" aria-hidden="true">
-            <g fill="none" stroke="#d4b483" strokeWidth="1.4">
-              <path d="M168 18c18 22 22 48 8 72" />
-              <path d="M148 28c28 8 46 28 48 54" />
-            </g>
-            <g fill="#f7f1e4">
-              <ellipse cx="168" cy="52" rx="22" ry="34" transform="rotate(18 168 52)" />
-              <ellipse cx="142" cy="70" rx="18" ry="30" transform="rotate(-24 142 70)" />
-              <ellipse cx="188" cy="78" rx="16" ry="28" transform="rotate(36 188 78)" />
-            </g>
-            <g fill="#d4b483" opacity="0.9">
-              <ellipse cx="196" cy="36" rx="10" ry="28" transform="rotate(28 196 36)" />
-              <ellipse cx="124" cy="42" rx="8" ry="24" transform="rotate(-32 124 42)" />
-            </g>
-            <circle cx="168" cy="68" r="7" fill="#e4c48a" />
-          </svg>
-          <svg className="ny-floral ny-floral-bl" viewBox="0 0 220 220" aria-hidden="true">
-            <g fill="#f7f1e4">
-              <ellipse cx="58" cy="150" rx="24" ry="36" transform="rotate(-16 58 150)" />
-              <ellipse cx="86" cy="168" rx="18" ry="30" transform="rotate(22 86 168)" />
-              <ellipse cx="40" cy="176" rx="16" ry="26" transform="rotate(-34 40 176)" />
-            </g>
-            <g fill="#d4b483">
-              <ellipse cx="28" cy="138" rx="8" ry="26" transform="rotate(-28 28 138)" />
-              <ellipse cx="102" cy="148" rx="7" ry="22" transform="rotate(30 102 148)" />
-            </g>
-            <circle cx="64" cy="164" r="6" fill="#e4c48a" />
+          <div className="ny-silk ny-silk-a" aria-hidden="true" />
+          <div className="ny-silk ny-silk-b" aria-hidden="true" />
+          <svg className="ny-silk-svg" viewBox="0 0 1200 620" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="ny-mahnaz-silk-gold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stopColor="#fffaf2" stopOpacity="0.85" />
+                <stop offset="46%" stopColor="#e8c896" stopOpacity="0.6" />
+                <stop offset="100%" stopColor="#b8894a" stopOpacity="0.08" />
+              </linearGradient>
+              <linearGradient id="ny-mahnaz-silk-teal" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stopColor="#245e5a" stopOpacity="0.16" />
+                <stop offset="58%" stopColor="#d8b477" stopOpacity="0.22" />
+                <stop offset="100%" stopColor="#fffaf2" stopOpacity="0" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M-40 470 C 180 320, 360 520, 610 360 C 820 225, 1020 300, 1240 110 L1240 230 C 1020 390, 820 330, 620 455 C 360 610, 170 420, -40 590 Z"
+              fill="url(#ny-mahnaz-silk-gold)"
+            />
+            <path
+              d="M-60 140 C 220 240, 400 40, 700 130 C 920 195, 1080 120, 1260 30 L1260 80 C 1080 180, 900 250, 680 185 C 400 100, 220 300, -60 195 Z"
+              fill="url(#ny-mahnaz-silk-teal)"
+            />
+            <path
+              d="M-40 520 C 240 380, 460 560, 760 410 C 980 300, 1090 330, 1240 240"
+              fill="none"
+              stroke="#b8894a"
+              strokeOpacity="0.32"
+              strokeWidth="2"
+            />
+            <path
+              d="M-30 210 C 260 300, 460 110, 760 200 C 980 265, 1120 190, 1230 110"
+              fill="none"
+              stroke="#245e5a"
+              strokeOpacity="0.16"
+              strokeWidth="2"
+            />
           </svg>
           <div className="ny-hero-shimmer" aria-hidden="true" />
           <div className="ny-particles" aria-hidden="true">
@@ -171,30 +181,57 @@ export default function NewYear2027Page() {
 
         <section className="ny-section" aria-labelledby="ny-business-heading">
           <h2 id="ny-business-heading" className="ny-section-title ny-display">
-            If a conversation would be useful
+            Let&apos;s create beautiful memories in 2027.
           </h2>
-          <p className="ny-section-lead">These are the places my work currently lives.</p>
+          <p className="ny-section-lead">Discover how we can bring your ideas and special moments to life.</p>
           <div className="ny-business-grid">
             <a href={ny2027Links.events} className="ny-card" target="_blank" rel="noreferrer">
               <span className="ny-logo-chip">
-                <Image src={ny2027Business.events.logo} alt="" width={180} height={72} />
+                <Image
+                  src={ny2027Business.events.logo}
+                  alt=""
+                  width={180}
+                  height={72}
+                  className="ny-logo ny-logo-events"
+                />
               </span>
               <h3 className="ny-display">{ny2027Business.events.name}</h3>
               <p>{ny2027Business.events.description}</p>
+              <span className="ny-card-link">
+                Explore ProVia Events <span aria-hidden="true">→</span>
+              </span>
             </a>
             <a href={ny2027Links.eventAgent} className="ny-card" target="_blank" rel="noreferrer">
               <span className="ny-logo-chip">
-                <Image src={ny2027Business.eventAgent.logo} alt="" width={180} height={72} />
+                <Image
+                  src={ny2027Business.eventAgent.logo}
+                  alt=""
+                  width={180}
+                  height={72}
+                  className="ny-logo ny-logo-eventagent"
+                />
               </span>
               <h3 className="ny-display">{ny2027Business.eventAgent.name}</h3>
               <p>{ny2027Business.eventAgent.description}</p>
+              <span className="ny-card-link">
+                Explore EventAgent <span aria-hidden="true">→</span>
+              </span>
             </a>
             <a href={ny2027Links.hubReferral} className="ny-card" target="_blank" rel="noreferrer">
               <span className="ny-logo-chip">
-                <Image src={ny2027Business.hub.logo} alt="" width={180} height={72} />
+                <Image
+                  src={ny2027Business.hub.logo}
+                  alt=""
+                  width={180}
+                  height={72}
+                  className="ny-logo ny-logo-hub"
+                />
               </span>
               <h3 className="ny-display">{ny2027Business.hub.name}</h3>
               <p>{ny2027Business.hub.description}</p>
+              <span className="ny-card-link">
+                Explore ProVia Hub <span aria-hidden="true">→</span>
+              </span>
             </a>
           </div>
         </section>

@@ -4,7 +4,7 @@ export const NY2027_CAMPAIGN = 'founder-ny2027';
 export const NY2027_MEDIUM = 'referral';
 export const NY2027_SOURCE = 'mahnazalikhani.com';
 export const NY2027_PATH = '/2027/';
-export const NY2027_OG_IMAGE = '/uploads/Mahnaz-New-Year-2027-Preview.png';
+export const NY2027_OG_IMAGE = '/uploads/Mahnaz-New-Year-2027-Preview.jpg';
 
 export const NY2027_OFFER_CODE = 'NY2027';
 export const NY2027_BOOKING_DEADLINE = '2027-01-15';

@@ -39,6 +39,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: imageUrl,
+        secureUrl: imageUrl,
+        type: 'image/jpeg',
         width: 1200,
         height: 630,
         alt: ny2027Copy.ogAlt,

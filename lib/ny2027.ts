@@ -41,12 +41,6 @@ export const ny2027Business = {
     description: 'A smarter way to plan, organize and manage events.',
     logo: '/uploads/ny2027/eventagent-logo.png',
   },
-  hub: {
-    name: 'ProVia Hub',
-    description:
-      'Helping businesses grow through technology, beautiful websites and smarter digital solutions.',
-    logo: '/uploads/ny2027/provia-hub-logo.png',
-  },
 } as const;
 
 export function campaignUrl(href: string, content: string): string {

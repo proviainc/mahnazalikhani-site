@@ -272,15 +272,16 @@
 
 .ny-portrait-frame {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 731 / 1024;
   width: 100%;
   max-width: 17.5rem;
   margin-inline: auto;
   overflow: hidden;
-  border-radius: 8.5rem 8.5rem 1.4rem 1.4rem;
-  border: 3px solid rgba(255, 252, 245, 0.92);
-  outline: 1px solid rgba(184, 137, 74, 0.55);
-  box-shadow: 0 18px 40px rgba(42, 33, 28, 0.16);
+  border-radius: 1rem;
+  border: 1px solid rgba(184, 137, 74, 0.6);
+  box-shadow:
+    0 18px 38px rgba(138, 90, 34, 0.16),
+    0 2px 8px rgba(138, 90, 34, 0.08);
   background: #fff;
 }
 
@@ -425,11 +426,6 @@
   max-width: 9.5rem;
   max-height: 2.6rem;
   object-fit: contain;
-}
-
-.ny-logo-chip img.ny-logo-hub {
-  height: 2.55rem;
-  max-height: 2.55rem;
 }
 
 .ny-logo-chip img.ny-logo-events {
@@ -605,7 +601,7 @@
   }
 
   .ny-business-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .ny-section {

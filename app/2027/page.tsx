@@ -141,7 +141,7 @@ export default function NewYear2027Page() {
                   fill
                   priority
                   sizes="(max-width: 768px) 42vw, 340px"
-                  className="object-cover object-[center_18%]"
+                  className="object-cover object-center"
                 />
               </div>
             </div>
@@ -215,22 +215,6 @@ export default function NewYear2027Page() {
               <p>{ny2027Business.eventAgent.description}</p>
               <span className="ny-card-link">
                 Explore EventAgent <span aria-hidden="true">→</span>
-              </span>
-            </a>
-            <a href={ny2027Links.hubReferral} className="ny-card" target="_blank" rel="noreferrer">
-              <span className="ny-logo-chip">
-                <Image
-                  src={ny2027Business.hub.logo}
-                  alt=""
-                  width={180}
-                  height={72}
-                  className="ny-logo ny-logo-hub"
-                />
-              </span>
-              <h3 className="ny-display">{ny2027Business.hub.name}</h3>
-              <p>{ny2027Business.hub.description}</p>
-              <span className="ny-card-link">
-                Explore ProVia Hub <span aria-hidden="true">→</span>
               </span>
             </a>
           </div>

@@ -21,7 +21,6 @@ export function CampaignShell({ children }: { children: ReactNode }) {
       <footer className="ny-campaign-footer">
         <p className="ny-display">{siteConfig.name}</p>
         <nav aria-label="Website links">
-          <Link href="/">Home</Link>
           <Link href="/card">Card</Link>
           <a href={siteConfig.secondaryCta.href} target="_blank" rel="noreferrer">
             LinkedIn

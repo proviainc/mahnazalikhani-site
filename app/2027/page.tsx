@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
 
 import { CampaignShell } from '../../components/ny2027/campaign-shell';
+import { OfferSection } from '../../components/ny2027/offer-section';
 import { SaveContactButton } from '../../components/ny2027/save-contact-button';
 import { ShareActions } from '../../components/ny2027/share-actions';
 import {
@@ -128,9 +128,6 @@ export default function NewYear2027Page() {
                 <span className="ny-rule-mark" />
               </div>
               <p className="ny-name ny-display">{siteConfig.name}</p>
-              <a href="#ny-message" className="ny-btn ny-btn-primary ny-hero-cta">
-                A special message for you
-              </a>
             </div>
 
             <div className="ny-enter ny-portrait-wrap">
@@ -168,18 +165,14 @@ export default function NewYear2027Page() {
 
             <div className="ny-actions" aria-label="Relationship actions">
               <SaveContactButton vcard={vcard} filename={getVcardFilename()} />
-              <Link href="/" className="ny-btn ny-btn-secondary">
-                Visit My Website
-              </Link>
-              <a href={siteConfig.secondaryCta.href} className="ny-btn ny-btn-secondary" target="_blank" rel="noreferrer">
-                Connect on LinkedIn
-              </a>
               <ShareActions url={pageUrl} title={ny2027Copy.ogTitle} text={ny2027Copy.ogDescription} />
             </div>
           </div>
         </section>
 
-        <section className="ny-section" aria-labelledby="ny-business-heading">
+        <OfferSection />
+
+        <section className="ny-section ny-business" aria-labelledby="ny-business-heading">
           <h2 id="ny-business-heading" className="ny-section-title ny-display">
             Let&apos;s create beautiful memories in 2027.
           </h2>
@@ -195,11 +188,11 @@ export default function NewYear2027Page() {
                   className="ny-logo ny-logo-events"
                 />
               </span>
-              <h3 className="ny-display">{ny2027Business.events.name}</h3>
+              <h3 className="ny-display">
+                {ny2027Business.events.name}
+                <span aria-hidden="true"> →</span>
+              </h3>
               <p>{ny2027Business.events.description}</p>
-              <span className="ny-card-link">
-                Explore ProVia Events <span aria-hidden="true">→</span>
-              </span>
             </a>
             <a href={ny2027Links.eventAgent} className="ny-card" target="_blank" rel="noreferrer">
               <span className="ny-logo-chip">
@@ -211,25 +204,22 @@ export default function NewYear2027Page() {
                   className="ny-logo ny-logo-eventagent"
                 />
               </span>
-              <h3 className="ny-display">{ny2027Business.eventAgent.name}</h3>
+              <h3 className="ny-display">
+                {ny2027Business.eventAgent.name}
+                <span aria-hidden="true"> →</span>
+              </h3>
               <p>{ny2027Business.eventAgent.description}</p>
-              <span className="ny-card-link">
-                Explore EventAgent <span aria-hidden="true">→</span>
-              </span>
             </a>
           </div>
         </section>
 
-        <section className="ny-section ny-experience" aria-labelledby="ny-experience-heading">
-          <div className="ny-panel">
-            <h2 id="ny-experience-heading" className="ny-section-title ny-display">
-              {ny2027Copy.experienceHeading}
-            </h2>
-            <p className="ny-section-lead">{ny2027Copy.experienceBody}</p>
-            <a href={ny2027Links.digitalExperience} className="ny-btn ny-btn-primary ny-experience-cta" target="_blank" rel="noreferrer">
-              {ny2027Copy.experienceCta}
-            </a>
-          </div>
+        <section className="ny-digital" aria-labelledby="ny-experience-heading">
+          <h2 id="ny-experience-heading" className="ny-display">
+            {ny2027Copy.experienceHeading}
+          </h2>
+          <a href={ny2027Links.digitalExperience} target="_blank" rel="noreferrer">
+            {ny2027Copy.experienceCta} <span aria-hidden="true">→</span>
+          </a>
         </section>
       </div>
     </CampaignShell>

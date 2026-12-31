@@ -1,59 +1,157 @@
+.ny-campaign {
+  min-height: 100vh;
+  background: #11322f;
+  color: #f7f1e4;
+}
+
+.ny-skip {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  z-index: 20;
+  padding: 0.5rem 0.8rem;
+  background: #f4e4c4;
+  color: #11322f;
+}
+
+.ny-skip:focus {
+  top: 0.75rem;
+}
+
+.ny-campaign-header,
+.ny-campaign-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding: 0.85rem 1.15rem;
+  background: #0d2826;
+}
+
+.ny-campaign-header {
+  border-bottom: 1px solid rgba(212, 180, 131, 0.22);
+}
+
+.ny-campaign-brand,
+.ny-campaign-home {
+  font-weight: 700;
+  color: #f7f1e4;
+}
+
+.ny-campaign-home {
+  color: #e4c48a;
+}
+
+.ny-campaign-footer {
+  border-top: 1px solid rgba(212, 180, 131, 0.22);
+  color: rgba(247, 241, 228, 0.82);
+  font-size: 0.9rem;
+}
+
+.ny-campaign-footer nav,
+.ny-campaign-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.ny-campaign-contact,
+.ny-campaign-attribution {
+  width: 100%;
+  font-size: 0.8rem;
+}
+
+.ny-campaign-attribution {
+  color: rgba(247, 241, 228, 0.62);
+}
+
 .ny-page {
-  --ny-ivory: #fbf7ef;
-  --ny-sand: #efe3d1;
-  --ny-espresso: #2a211c;
-  --ny-muted: #514a45;
-  --ny-copper: #a8643d;
-  --ny-copper-dark: #7d472b;
-  --ny-copper-light: #d6a37e;
-  --ny-teal: #245e5a;
-  color: var(--ny-espresso);
+  --ny-velvet: #11322f;
+  --ny-velvet-deep: #0d2826;
+  --ny-ivory: #f7f1e4;
+  --ny-gold: #d4b483;
+  --ny-gold-bright: #e4c48a;
+  --ny-muted: rgba(247, 241, 228, 0.8);
+  position: relative;
+  overflow-x: clip;
+  color: var(--ny-ivory);
   background:
-    radial-gradient(circle at 14% 0%, rgba(214, 163, 126, 0.28), transparent 34%),
-    radial-gradient(circle at 92% 12%, rgba(168, 100, 61, 0.14), transparent 30%),
-    linear-gradient(180deg, #fbf7ef 0%, #f5ecdf 52%, #fbf7ef 100%);
+    radial-gradient(circle at 86% 8%, rgba(228, 196, 138, 0.16), transparent 26%),
+    radial-gradient(circle at 8% 88%, rgba(255, 255, 255, 0.05), transparent 30%),
+    linear-gradient(180deg, #143834 0%, #11322f 48%, #0f2c2a 100%);
 }
 
 .ny-page .ny-fa {
   font-family: "Vazirmatn", "Noto Naskh Arabic", "Geeza Pro", "Noto Sans Arabic", Tahoma, sans-serif;
   direction: rtl;
   text-align: right;
-  line-height: 1.95;
+  line-height: 2.05;
   unicode-bidi: isolate;
+}
+
+.ny-display {
+  font-family: var(--font-display), "Cormorant Garamond", Georgia, serif;
 }
 
 .ny-hero {
   position: relative;
-  overflow-x: clip;
   isolation: isolate;
+  padding: 1.1rem 1.1rem 1.4rem;
 }
 
-.ny-page h1,
-.ny-page .ny-fa {
-  overflow-wrap: break-word;
-}
-
+.ny-floral,
 .ny-hero-shimmer,
-.ny-hero-silk {
+.ny-particles {
   pointer-events: none;
   position: absolute;
-  inset: 0;
   z-index: 0;
 }
 
+.ny-floral {
+  width: 8.4rem;
+  height: 8.4rem;
+  opacity: 0.95;
+}
+
+.ny-floral-tr {
+  top: -0.2rem;
+  right: -0.4rem;
+  animation: ny-floral-enter 1.1s ease-out both;
+}
+
+.ny-floral-bl {
+  left: -1.1rem;
+  bottom: -1rem;
+  animation: ny-floral-enter 1.2s ease-out both;
+}
+
 .ny-hero-shimmer {
-  background:
-    linear-gradient(110deg, transparent 20%, rgba(214, 163, 126, 0.28) 48%, transparent 74%),
-    radial-gradient(circle at 62% 28%, rgba(255, 255, 255, 0.55), transparent 24%);
+  inset: 0;
+  background: linear-gradient(110deg, transparent 18%, rgba(228, 196, 138, 0.22) 48%, transparent 74%);
   animation: ny-shimmer-settle 4.8s ease-out forwards;
 }
 
-.ny-hero-silk {
-  background:
-    radial-gradient(120% 70% at 0% 100%, rgba(168, 100, 61, 0.12), transparent 58%),
-    radial-gradient(90% 60% at 100% 80%, rgba(36, 94, 90, 0.1), transparent 52%);
-  animation: ny-silk-settle 5s ease-out forwards;
+.ny-particles {
+  inset: 0;
 }
+
+.ny-particles span {
+  position: absolute;
+  width: 0.28rem;
+  height: 0.28rem;
+  border-radius: 999px;
+  background: rgba(228, 196, 138, 0.85);
+  box-shadow: 0 0 10px rgba(228, 196, 138, 0.45);
+  animation: ny-particle 4.6s ease-out forwards;
+}
+
+.ny-particles span:nth-child(1) { top: 18%; left: 12%; }
+.ny-particles span:nth-child(2) { top: 28%; left: 78%; animation-delay: 0.2s; }
+.ny-particles span:nth-child(3) { top: 62%; left: 22%; animation-delay: 0.35s; }
+.ny-particles span:nth-child(4) { top: 48%; left: 64%; animation-delay: 0.15s; }
+.ny-particles span:nth-child(5) { top: 74%; left: 84%; animation-delay: 0.4s; }
+.ny-particles span:nth-child(6) { top: 14%; left: 46%; animation-delay: 0.25s; }
 
 .ny-hero-inner,
 .ny-section {
@@ -61,44 +159,89 @@
   z-index: 1;
 }
 
+.ny-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(7.4rem, 0.85fr);
+  gap: 0.9rem;
+  align-items: center;
+  max-width: 68rem;
+  margin: 0 auto;
+}
+
 .ny-enter {
   animation: ny-enter 0.95s ease-out both;
 }
 
-.ny-year {
-  font-family: var(--font-display), "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(4.6rem, 17vw, 8.8rem);
-  line-height: 0.82;
-  letter-spacing: -0.04em;
-  font-weight: 600;
-  color: var(--ny-copper);
-  text-shadow: 0 1px 0 rgba(214, 163, 126, 0.55);
-}
-
 .ny-kicker {
-  color: var(--ny-copper-dark);
-  font-size: 0.78rem;
+  color: var(--ny-gold-bright);
+  font-size: 0.68rem;
   font-weight: 700;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
-.ny-display {
+.ny-year {
+  margin-top: 0.3rem;
   font-family: var(--font-display), "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(3.2rem, 14vw, 7.6rem);
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  color: var(--ny-gold);
+}
+
+.ny-heading {
+  margin-top: 0.3rem;
+  font-size: clamp(1.28rem, 5.1vw, 2.9rem);
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.ny-heading-fa {
+  margin-top: 0.4rem;
+  width: 100%;
+  font-size: clamp(1.05rem, 4.2vw, 1.7rem);
+  font-weight: 700;
+  color: var(--ny-gold-bright);
+}
+
+.ny-name {
+  margin-top: 0.65rem;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  font-style: italic;
+}
+
+.ny-hero-cta {
+  margin-top: 0.85rem;
+  max-width: 16rem;
+  white-space: nowrap;
+  font-size: 0.82rem;
+  padding-inline: 0.8rem;
+}
+
+.ny-portrait-wrap {
+  animation: ny-portrait-enter 1.05s ease-out both;
 }
 
 .ny-portrait-frame {
-  border: 3px solid #fff;
-  outline: 1px solid rgba(168, 100, 61, 0.35);
-  box-shadow: 0 28px 60px rgba(42, 33, 28, 0.14);
-  background: #fff;
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  max-width: 17.5rem;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 8.5rem 8.5rem 1.4rem 1.4rem;
+  border: 3px solid rgba(228, 196, 138, 0.85);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+  background: #1b403c;
 }
 
 .ny-rule {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  width: min(16rem, 100%);
+  gap: 0.6rem;
+  width: min(12rem, 100%);
+  margin-top: 0.7rem;
 }
 
 .ny-rule::before,
@@ -106,14 +249,122 @@
   content: "";
   height: 1px;
   flex: 1;
-  background: linear-gradient(90deg, transparent, var(--ny-copper-light), transparent);
+  background: linear-gradient(90deg, transparent, var(--ny-gold), transparent);
 }
 
 .ny-rule-mark {
-  width: 0.45rem;
-  height: 0.45rem;
+  width: 0.4rem;
+  height: 0.4rem;
   transform: rotate(45deg);
-  background: var(--ny-copper);
+  background: var(--ny-gold);
+}
+
+.ny-section {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0.4rem 1.1rem 1.3rem;
+}
+
+.ny-panel,
+.ny-card {
+  border: 1px solid rgba(212, 180, 131, 0.28);
+  background: rgba(13, 40, 38, 0.72);
+  border-radius: 1.35rem;
+  padding: 1.15rem 1.1rem;
+}
+
+.ny-message-en,
+.ny-message-fa {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.ny-message-en {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--ny-muted);
+}
+
+.ny-message-fa {
+  margin-top: 1.1rem;
+  font-size: 1.08rem;
+  color: var(--ny-ivory);
+}
+
+.ny-closing {
+  margin-top: 1.15rem;
+  color: var(--ny-muted);
+}
+
+.ny-signature {
+  margin-top: 0.15rem;
+  font-size: 1.7rem;
+  font-style: italic;
+}
+
+.ny-actions {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 1.15rem;
+}
+
+.ny-share {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.ny-share .ny-btn-secondary {
+  min-height: 2.5rem;
+  font-size: 0.84rem;
+}
+
+.ny-section-title {
+  font-size: 1.7rem;
+}
+
+.ny-section-lead {
+  margin-top: 0.45rem;
+  max-width: 40rem;
+  color: var(--ny-muted);
+  line-height: 1.65;
+}
+
+.ny-business-grid {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.9rem;
+}
+
+.ny-card h3 {
+  margin-top: 0.7rem;
+  font-size: 1.45rem;
+}
+
+.ny-card p {
+  margin-top: 0.4rem;
+  color: var(--ny-muted);
+  line-height: 1.6;
+}
+
+.ny-logo-chip {
+  display: flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: 0.35rem 0.55rem;
+  border-radius: 0.7rem;
+  background: #f7f1e4;
+}
+
+.ny-logo-chip img {
+  width: auto;
+  max-width: 9.5rem;
+  max-height: 2.5rem;
+  object-fit: contain;
+}
+
+.ny-experience-cta {
+  margin-top: 1rem;
+  max-width: 18rem;
 }
 
 .ny-btn {
@@ -130,52 +381,30 @@
   transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
-.ny-btn:focus-visible {
-  outline: 2px solid var(--ny-copper);
+.ny-btn:focus-visible,
+.ny-campaign-header a:focus-visible,
+.ny-campaign-footer a:focus-visible,
+.ny-card:focus-visible {
+  outline: 2px solid var(--ny-gold-bright);
   outline-offset: 3px;
 }
 
 .ny-btn-primary {
-  background: var(--ny-espresso);
-  color: var(--ny-ivory);
-}
-
-.ny-btn-primary:hover {
-  background: var(--ny-copper-dark);
+  background: var(--ny-gold);
+  color: #1b2c29;
 }
 
 .ny-btn-secondary {
-  border: 1px solid rgba(42, 33, 28, 0.15);
-  background: rgba(255, 255, 255, 0.7);
-  color: var(--ny-espresso);
-}
-
-.ny-btn-secondary:hover {
-  border-color: var(--ny-copper);
-  color: var(--ny-copper);
-}
-
-.ny-card {
-  border: 1px solid rgba(42, 33, 28, 0.1);
-  background: rgba(251, 247, 239, 0.88);
-  border-radius: 1.75rem;
-  padding: 1.25rem;
-  box-shadow: 0 18px 40px rgba(42, 33, 28, 0.06);
+  border: 1px solid rgba(228, 196, 138, 0.45);
+  background: transparent;
+  color: var(--ny-ivory);
 }
 
 .ny-share-status {
-  min-height: 1.25rem;
-  margin-top: 0.65rem;
+  min-height: 1.2rem;
   font-size: 0.82rem;
   font-weight: 700;
-  color: var(--ny-teal);
-}
-
-.ny-share-url {
-  margin-top: 0.35rem;
-  word-break: break-all;
-  font-size: 0.75rem;
-  color: var(--ny-muted);
+  color: var(--ny-gold-bright);
 }
 
 .sr-only {
@@ -192,42 +421,95 @@
 
 @keyframes ny-enter {
   from {
-    transform: translateY(12px);
+    transform: translateY(10px);
   }
   to {
     transform: translateY(0);
   }
 }
 
+@keyframes ny-portrait-enter {
+  from {
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ny-floral-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(8px, -8px, 0);
+  }
+  to {
+    opacity: 0.9;
+    transform: none;
+  }
+}
+
 @keyframes ny-shimmer-settle {
   0% {
-    opacity: 0.2;
+    opacity: 0.15;
     transform: translate3d(-4%, 0, 0);
   }
   40% {
-    opacity: 0.95;
+    opacity: 0.9;
   }
   100% {
-    opacity: 0.5;
+    opacity: 0.4;
     transform: translate3d(3%, 1%, 0);
   }
 }
 
-@keyframes ny-silk-settle {
+@keyframes ny-particle {
   0% {
-    opacity: 0.3;
-    transform: translate3d(0, 10px, 0);
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  35% {
+    opacity: 0.95;
   }
   100% {
-    opacity: 0.85;
-    transform: translate3d(0, 0, 0);
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 720px) {
+  .ny-hero {
+    padding: 2rem 1.5rem 2.2rem;
+  }
+
+  .ny-hero-inner {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2rem;
+  }
+
+  .ny-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ny-business-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ny-section {
+    padding-inline: 1.5rem;
+  }
+
+  .ny-floral {
+    width: 12.5rem;
+    height: 12.5rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ny-floral,
   .ny-hero-shimmer,
-  .ny-hero-silk,
+  .ny-particles span,
   .ny-enter,
+  .ny-portrait-wrap,
   .ny-btn {
     animation: none !important;
     transition: none !important;
@@ -235,7 +517,11 @@
   }
 
   .ny-hero-shimmer,
-  .ny-hero-silk {
+  .ny-floral {
     opacity: 0.55;
+  }
+
+  .ny-particles span {
+    opacity: 0.4;
   }
 }

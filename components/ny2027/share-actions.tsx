@@ -32,7 +32,7 @@ export function ShareActions({ url, title, text }: ShareActionsProps) {
       await navigator.clipboard.writeText(url);
       setStatus('Greeting link copied.');
     } catch {
-      setStatus('Copy is unavailable. Select the greeting URL instead.');
+      setStatus('Copy is unavailable in this browser.');
     }
   }
 
@@ -46,10 +46,6 @@ export function ShareActions({ url, title, text }: ShareActionsProps) {
       </button>
       <p className="ny-share-status" aria-live="polite">
         {status}
-      </p>
-      <p className="ny-share-url">
-        <span className="sr-only">Greeting URL: </span>
-        {url}
       </p>
     </div>
   );

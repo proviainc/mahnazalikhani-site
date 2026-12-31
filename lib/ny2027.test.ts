@@ -1,11 +1,14 @@
 import { describe, expect, it } from 'vitest';
 
-import { getNy2027OgImageUrl, getNy2027PageUrl, ny2027Links } from './ny2027';
+import { getNy2027OgImageUrl, getNy2027PageUrl, ny2027Copy, ny2027Links } from './ny2027';
 
 describe('Mahnaz 2027 campaign attribution', () => {
   it('builds the canonical campaign URL and approved OG image URL', () => {
     expect(getNy2027PageUrl()).toBe('https://mahnazalikhani.com/2027/');
-    expect(getNy2027OgImageUrl()).toBe('https://mahnazalikhani.com/uploads/Mahnaz-New-Year-2027-Preview.png');
+    expect(getNy2027OgImageUrl()).toBe('https://mahnazalikhani.com/uploads/Mahnaz-2027-C-Signature-Celebration.png');
+    expect(ny2027Copy.heading).toBe('Happy New Year');
+    expect(ny2027Copy.headingFa).toBe('سال نو میلادی مبارک');
+    expect(ny2027Copy.year).toBe('2027');
   });
 
   it('sends event inquiries through the existing Events start route with campaign UTMs', () => {

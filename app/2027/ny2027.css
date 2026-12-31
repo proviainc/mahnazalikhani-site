@@ -1,0 +1,871 @@
+.ny-campaign {
+  --ny-gold-deep: #8a5a22;
+  --ny-teal: #173f3d;
+  min-height: 100vh;
+  background: #fbf4e8;
+  color: #173f3d;
+}
+
+.ny-campaign :where(a, button, summary):focus-visible {
+  outline: 2px solid var(--ny-gold-deep);
+  outline-offset: 3px;
+}
+
+.ny-skip {
+  position: absolute;
+  left: 0.75rem;
+  top: -3rem;
+  z-index: 20;
+  padding: 0.5rem 0.8rem;
+  background: #173f3d;
+  color: #fbf4e8;
+}
+
+.ny-skip:focus {
+  top: 0.75rem;
+}
+
+.ny-skip:focus-visible {
+  outline: 2px solid #8a5a22;
+  outline-offset: 2px;
+}
+
+.ny-campaign-header,
+.ny-campaign-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.8rem;
+  background: rgba(251, 246, 236, 0.94);
+}
+
+.ny-campaign-header {
+  padding: 0.25rem 1rem;
+  border-bottom: 1px solid rgba(184, 137, 74, 0.22);
+}
+
+.ny-campaign-header a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+}
+
+.ny-campaign-brand,
+.ny-campaign-home {
+  font-weight: 700;
+  color: #173f3d;
+}
+
+.ny-campaign-brand {
+  font-size: 0.92rem;
+}
+
+.ny-campaign-home {
+  color: #8a5a22;
+  font-size: 0.82rem;
+}
+
+.ny-campaign-footer {
+  padding: 0.5rem 1rem;
+  border-top: 1px solid rgba(184, 137, 74, 0.22);
+  color: #3f5652;
+  font-size: 0.76rem;
+}
+
+.ny-campaign-footer nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+}
+
+.ny-campaign-footer p.ny-display {
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.ny-campaign-footer nav,
+.ny-campaign-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.65rem;
+}
+
+.ny-campaign-contact {
+  width: 100%;
+  gap: 0.05rem 0.65rem;
+  font-size: 0.7rem;
+}
+
+.ny-campaign-contact a,
+.ny-campaign-attribution {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.75rem;
+}
+
+.ny-campaign-attribution {
+  font-size: 0.68rem;
+  color: #5d6a65;
+}
+
+.ny-page {
+  --ny-ivory: #fbf4e8;
+  --ny-champagne: #ead6b8;
+  --ny-champagne-soft: #f5e7d2;
+  --ny-gold: #b8894a;
+  --ny-gold-deep: #8a5a22;
+  --ny-gold-bright: #d8b477;
+  --ny-teal: #173f3d;
+  --ny-teal-soft: #2c6560;
+  --ny-muted: #3f5652;
+  --ny-line: rgba(184, 137, 74, 0.28);
+  position: relative;
+  overflow-x: clip;
+  color: var(--ny-teal);
+  background:
+    radial-gradient(circle at 86% 8%, rgba(232, 200, 150, 0.5), transparent 28%),
+    radial-gradient(circle at 8% 88%, rgba(36, 94, 90, 0.1), transparent 32%),
+    linear-gradient(180deg, #fdf8ef 0%, #f7ebd9 48%, #fbf4e8 100%);
+}
+
+.ny-page .ny-fa {
+  font-family: "Vazirmatn", "Noto Naskh Arabic", "Geeza Pro", "Noto Sans Arabic", Tahoma, sans-serif;
+  direction: rtl;
+  text-align: right;
+  line-height: 2.05;
+  unicode-bidi: isolate;
+}
+
+.ny-display {
+  font-family: var(--font-display), "Cormorant Garamond", Georgia, serif;
+}
+
+.ny-hero {
+  position: relative;
+  isolation: isolate;
+  padding: 0.75rem 1rem 0.9rem;
+}
+
+.ny-silk,
+.ny-silk-svg,
+.ny-hero-shimmer,
+.ny-particles {
+  pointer-events: none;
+  position: absolute;
+  z-index: 0;
+}
+
+.ny-silk {
+  border-radius: 50%;
+  filter: blur(24px);
+  opacity: 0.72;
+}
+
+.ny-silk-a {
+  --ny-rot: -8deg;
+  width: 76%;
+  height: 64%;
+  top: -18%;
+  right: -24%;
+  transform: rotate(var(--ny-rot));
+  background: linear-gradient(
+    118deg,
+    rgba(255, 255, 255, 0.9),
+    rgba(232, 200, 150, 0.5) 46%,
+    rgba(184, 137, 74, 0.14) 72%,
+    transparent
+  );
+  animation: ny-silk-settle 5s ease-out forwards;
+}
+
+.ny-silk-b {
+  --ny-rot: 7deg;
+  width: 78%;
+  height: 58%;
+  left: -26%;
+  bottom: -18%;
+  transform: rotate(var(--ny-rot));
+  background: linear-gradient(
+    120deg,
+    rgba(36, 94, 90, 0.14),
+    rgba(245, 231, 210, 0.7) 44%,
+    rgba(216, 180, 119, 0.3)
+  );
+  animation: ny-silk-settle 5.4s ease-out forwards;
+}
+
+.ny-silk-svg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.92;
+  animation: ny-silk-flow 5s ease-out forwards;
+}
+
+.ny-hero-shimmer {
+  inset: 0;
+  background:
+    linear-gradient(110deg, transparent 18%, rgba(255, 255, 255, 0.55) 44%, rgba(216, 180, 119, 0.35) 54%, transparent 76%),
+    radial-gradient(circle at 64% 26%, rgba(255, 255, 255, 0.6), transparent 24%);
+  animation: ny-shimmer-settle 4.8s ease-out forwards;
+}
+
+.ny-particles {
+  inset: 0;
+}
+
+.ny-particles span {
+  position: absolute;
+  width: 0.28rem;
+  height: 0.28rem;
+  border-radius: 999px;
+  background: rgba(184, 137, 74, 0.85);
+  box-shadow: 0 0 10px rgba(216, 180, 119, 0.55);
+  animation: ny-particle 4.6s ease-out forwards;
+}
+
+.ny-particles span:nth-child(1) { top: 18%; left: 12%; }
+.ny-particles span:nth-child(2) { top: 28%; left: 78%; animation-delay: 0.2s; }
+.ny-particles span:nth-child(3) { top: 62%; left: 22%; animation-delay: 0.35s; }
+.ny-particles span:nth-child(4) { top: 48%; left: 64%; animation-delay: 0.15s; }
+.ny-particles span:nth-child(5) { top: 74%; left: 84%; animation-delay: 0.4s; }
+.ny-particles span:nth-child(6) { top: 14%; left: 46%; animation-delay: 0.25s; }
+
+.ny-hero-inner,
+.ny-section {
+  position: relative;
+  z-index: 1;
+}
+
+.ny-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(7.4rem, 0.85fr);
+  gap: 0.75rem;
+  align-items: center;
+  max-width: 68rem;
+  margin: 0 auto;
+}
+
+.ny-enter {
+  animation: ny-enter 0.95s ease-out both;
+}
+
+.ny-kicker {
+  color: var(--ny-gold-deep);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ny-year {
+  margin-top: 0.15rem;
+  font-family: var(--font-display), "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.6rem, 12.2vw, 7.6rem);
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  color: #8a5a22;
+  background: linear-gradient(180deg, #7d4e1d 0%, #c2934e 46%, #8a5a22 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .ny-year {
+    color: transparent;
+  }
+}
+
+.ny-heading {
+  margin-top: 0.15rem;
+  font-size: clamp(1.2rem, 4.7vw, 2.9rem);
+  line-height: 1.1;
+  font-weight: 600;
+  color: var(--ny-teal);
+}
+
+.ny-page .ny-heading-fa {
+  margin-top: 0.2rem;
+  width: 100%;
+  font-size: clamp(0.95rem, 3.8vw, 1.7rem);
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--ny-teal);
+}
+
+.ny-name {
+  margin-top: 0.3rem;
+  font-size: clamp(1.1rem, 3.4vw, 2rem);
+  font-style: italic;
+  line-height: 1.2;
+  color: var(--ny-teal);
+}
+
+.ny-portrait-wrap {
+  animation: ny-portrait-enter 1.05s ease-out both;
+}
+
+.ny-portrait-frame {
+  position: relative;
+  aspect-ratio: 731 / 1024;
+  width: 100%;
+  max-width: 17.5rem;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid rgba(184, 137, 74, 0.6);
+  box-shadow:
+    0 18px 38px rgba(138, 90, 34, 0.16),
+    0 2px 8px rgba(138, 90, 34, 0.08);
+  background: #fff;
+}
+
+.ny-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: min(8rem, 100%);
+  margin-top: 0.35rem;
+}
+
+.ny-rule::before,
+.ny-rule::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--ny-gold), transparent);
+}
+
+.ny-rule-mark {
+  width: 0.35rem;
+  height: 0.35rem;
+  transform: rotate(45deg);
+  background: var(--ny-gold);
+}
+
+.ny-section {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0.25rem 1rem 0.75rem;
+}
+
+.ny-panel,
+.ny-card {
+  border: 1px solid var(--ny-line);
+  background: rgba(255, 251, 244, 0.86);
+  border-radius: 1rem;
+  padding: 0.8rem 0.85rem;
+  box-shadow: 0 10px 28px rgba(42, 33, 28, 0.05);
+}
+
+.ny-message-en,
+.ny-message-fa {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.ny-message-en {
+  font-size: 0.97rem;
+  line-height: 1.58;
+  color: var(--ny-muted);
+}
+
+.ny-page .ny-message-fa {
+  margin-top: 0.7rem;
+  font-size: 1rem;
+  line-height: 1.72;
+  color: var(--ny-teal);
+}
+
+.ny-closing {
+  margin-top: 0.65rem;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  color: var(--ny-muted);
+}
+
+.ny-signature {
+  margin-top: 0.05rem;
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.3;
+  color: var(--ny-gold-deep);
+}
+
+.ny-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem 0.5rem;
+  margin-top: 0.7rem;
+  align-items: start;
+}
+
+.ny-share {
+  display: contents;
+}
+
+.ny-share-fallback {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.05rem 0.65rem;
+  min-height: 2.75rem;
+}
+
+.ny-copy-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  padding: 0 0.25rem;
+  color: var(--ny-gold-deep);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.ny-copy-link:focus-visible {
+  outline: 2px solid var(--ny-gold-deep);
+  outline-offset: 2px;
+}
+
+.ny-share-status {
+  min-height: 0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ny-teal);
+}
+
+.ny-offer-section {
+  padding-top: 0.1rem;
+}
+
+.ny-offer-card {
+  border: 1px solid var(--ny-line);
+  border-top: 3px solid var(--ny-gold);
+  border-radius: 1rem;
+  padding: 0.8rem 0.85rem;
+  background:
+    radial-gradient(circle at 92% 0%, rgba(232, 200, 150, 0.45), transparent 50%),
+    linear-gradient(180deg, rgba(255, 252, 246, 0.97), rgba(250, 243, 231, 0.94));
+  box-shadow: 0 10px 26px rgba(42, 33, 28, 0.07);
+}
+
+.ny-offer-kicker {
+  color: var(--ny-gold-deep);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.ny-offer-headline {
+  margin-top: 0.1rem;
+  font-size: 1.28rem;
+  line-height: 1.15;
+  font-weight: 600;
+  color: var(--ny-teal);
+}
+
+.ny-offer-amount {
+  margin-top: 0.25rem;
+  font-size: 1.5rem;
+  line-height: 1.12;
+  font-weight: 600;
+  color: var(--ny-gold-deep);
+}
+
+.ny-offer-support {
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ny-muted);
+}
+
+.ny-offer-eligibility {
+  margin-top: 0.45rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  font-weight: 650;
+  color: var(--ny-teal);
+}
+
+.ny-offer-ctas {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+  align-items: stretch;
+}
+
+.ny-offer-ctas .ny-btn {
+  min-height: 2.75rem;
+  border-radius: 0.85rem;
+  padding: 0.4rem 0.55rem;
+  font-size: 0.78rem;
+  line-height: 1.16;
+}
+
+.ny-offer-ctas-closed {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.ny-offer-closed-note {
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--ny-muted);
+}
+
+.ny-offer-inquiry-note {
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: var(--ny-muted);
+}
+
+.ny-offer-terms {
+  margin-top: 0.35rem;
+  border-top: 1px solid var(--ny-line);
+  padding-top: 0.15rem;
+}
+
+.ny-offer-terms summary {
+  display: flex;
+  min-height: 2.75rem;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ny-teal);
+}
+
+.ny-offer-terms summary:focus-visible {
+  outline: 2px solid var(--ny-gold-deep);
+  outline-offset: 2px;
+}
+
+.ny-offer-terms ul {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.1rem 0 0.35rem;
+  padding-left: 1rem;
+  list-style: disc;
+  font-size: 0.72rem;
+  line-height: 1.42;
+  color: var(--ny-muted);
+}
+
+.ny-section-title {
+  font-size: 1.25rem;
+  line-height: 1.18;
+  color: var(--ny-teal);
+}
+
+.ny-business .ny-section-title {
+  font-size: 1.22rem;
+}
+
+.ny-section-lead {
+  margin-top: 0.2rem;
+  max-width: 40rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ny-muted);
+}
+
+.ny-business-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+}
+
+.ny-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.65rem 0.6rem;
+  border-radius: 0.9rem;
+}
+
+.ny-card h3 {
+  margin-top: 0.4rem;
+  font-size: 1rem;
+  line-height: 1.15;
+  color: var(--ny-teal);
+}
+
+.ny-card p {
+  margin-top: 0.25rem;
+  font-size: 0.73rem;
+  line-height: 1.38;
+  color: var(--ny-muted);
+}
+
+.ny-logo-chip {
+  display: flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0.2rem 0.4rem;
+  border: 1px solid rgba(184, 137, 74, 0.16);
+  border-radius: 0.55rem;
+  background: #fffdf8;
+}
+
+.ny-logo-chip img {
+  width: auto;
+  height: auto;
+  max-width: 6.8rem;
+  max-height: 1.75rem;
+  object-fit: contain;
+}
+
+.ny-logo-chip img.ny-logo-events {
+  height: 1.55rem;
+  max-height: 1.55rem;
+}
+
+.ny-logo-chip img.ny-logo-eventagent {
+  width: 6.7rem;
+  height: 1.56rem;
+  max-width: 6.7rem;
+  max-height: 1.56rem;
+  object-fit: cover;
+  object-position: 50% 47%;
+}
+
+.ny-digital {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.05rem 0.45rem;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0.35rem 1rem 0.55rem;
+  text-align: center;
+}
+
+.ny-digital h2 {
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ny-teal);
+}
+
+.ny-digital a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ny-gold-deep);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ny-btn {
+  display: inline-flex;
+  min-height: 2.75rem;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.ny-btn:focus-visible,
+.ny-campaign-header a:focus-visible,
+.ny-campaign-footer a:focus-visible,
+.ny-card:focus-visible,
+.ny-digital a:focus-visible {
+  outline: 2px solid var(--ny-gold-deep);
+  outline-offset: 3px;
+}
+
+.ny-btn-primary {
+  background: var(--ny-teal);
+  color: var(--ny-ivory);
+}
+
+.ny-btn-primary:hover {
+  background: #0f302e;
+}
+
+.ny-btn-secondary {
+  border: 1px solid rgba(23, 63, 61, 0.18);
+  background: rgba(255, 253, 248, 0.86);
+  color: var(--ny-teal);
+}
+
+.ny-btn-secondary:hover {
+  border-color: var(--ny-gold);
+}
+
+.ny-actions .ny-btn {
+  padding-inline: 0.55rem;
+  font-size: 0.82rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes ny-enter {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes ny-portrait-enter {
+  from {
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ny-silk-settle {
+  0% {
+    opacity: 0.25;
+    transform: translate3d(0, 10px, 0) rotate(var(--ny-rot, 0deg));
+  }
+  100% {
+    opacity: 0.85;
+    transform: translate3d(0, 0, 0) rotate(var(--ny-rot, 0deg));
+  }
+}
+
+@keyframes ny-silk-flow {
+  0% {
+    opacity: 0.35;
+    transform: translate3d(2%, -1%, 0);
+  }
+  100% {
+    opacity: 0.9;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ny-shimmer-settle {
+  0% {
+    opacity: 0.15;
+    transform: translate3d(-4%, 0, 0);
+  }
+  40% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0.4;
+    transform: translate3d(3%, 1%, 0);
+  }
+}
+
+@keyframes ny-particle {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  35% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 720px) {
+  .ny-campaign-header,
+  .ny-campaign-footer {
+    padding-inline: 1.5rem;
+  }
+
+  .ny-hero {
+    padding: 1.4rem 1.5rem 1.6rem;
+  }
+
+  .ny-hero-inner {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2rem;
+  }
+
+  .ny-section {
+    padding-inline: 1.5rem;
+  }
+
+  .ny-panel {
+    padding: 1rem 1.15rem;
+  }
+
+  .ny-offer-card {
+    max-width: 46rem;
+    margin-inline: auto;
+    padding: 1rem 1.15rem;
+  }
+
+  .ny-offer-ctas {
+    grid-template-columns: minmax(0, 21rem) minmax(0, 14rem);
+    justify-content: start;
+  }
+
+  .ny-offer-ctas-closed {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .ny-actions {
+    max-width: 32rem;
+  }
+
+  .ny-digital {
+    gap: 0.1rem 0.55rem;
+    padding: 0.5rem 1.5rem 0.65rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ny-silk,
+  .ny-silk-svg,
+  .ny-hero-shimmer,
+  .ny-particles span,
+  .ny-enter,
+  .ny-portrait-wrap,
+  .ny-btn {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+
+  .ny-silk,
+  .ny-hero-shimmer,
+  .ny-silk-svg {
+    opacity: 0.55;
+  }
+
+  .ny-particles span {
+    opacity: 0.4;
+  }
+}

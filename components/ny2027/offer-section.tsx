@@ -6,6 +6,7 @@ import {
   getNy2027OfferPhase,
   ny2027Links,
   ny2027Offer,
+  ny2027OfferMessages,
   type Ny2027OfferPhase,
 } from '../../lib/ny2027';
 
@@ -25,6 +26,7 @@ export function OfferSection() {
       <div className="ny-offer-card">
         <p className="ny-offer-kicker">
           {ny2027Offer.kicker} · {ny2027Offer.code}
+          {bookingOpen ? '' : ` · ${ny2027OfferMessages.bookingClosedLabel}`}
         </p>
         <h2 id="ny-offer-heading" className="ny-offer-headline ny-display">
           {ny2027Offer.headline}
@@ -54,18 +56,16 @@ export function OfferSection() {
           </div>
         ) : (
           <div className="ny-offer-ctas ny-offer-ctas-closed">
-            <p className="ny-offer-closed-note">
-              The complimentary consultation booking deadline has passed. You can still send an inquiry to explore
-              celebrating together in 2027.
-            </p>
+            <p className="ny-offer-closed-note">{ny2027OfferMessages.closedNotice}</p>
             <a
               href={ny2027Links.inquiry}
               className="ny-btn ny-btn-primary ny-offer-cta-primary"
               target="_blank"
               rel="noreferrer"
             >
-              Prefer to send an inquiry?
+              {ny2027OfferMessages.closedInquiryLabel}
             </a>
+            <p className="ny-offer-inquiry-note">{ny2027OfferMessages.closedInquiryNote}</p>
           </div>
         )}
 

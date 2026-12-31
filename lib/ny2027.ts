@@ -94,11 +94,12 @@ export const ny2027Offer = {
   offer: '15% OFF — Up to $750 in savings',
   supportingCopy:
     "Enjoy an exclusive New Year benefit on selected event planning, design and coordination services. Let's explore how we can bring your celebration to life.",
-  eligibilitySummary: 'New qualifying bookings only · Minimum service fee CAD $2,000 · Before applicable taxes',
+  eligibilitySummary:
+    'Complimentary 25-minute event consultation · New qualifying bookings only · Minimum service fee CAD $2,000 · Before applicable taxes',
   terms: [
     'Discount: 15% of eligible professional service fees, up to a maximum of CAD $750.',
     'Minimum eligible professional service fee: CAD $2,000.',
-    'Complimentary consultation: 30 minutes (the existing booking calendar currently reserves a 25-minute intro call).',
+    'Complimentary 25-minute event consultation.',
     'Consultation booking deadline: January 15, 2027 (Toronto time).',
     'Signed service agreement and required deposit deadline: January 31, 2027 (Toronto time).',
     'Eligible service delivery during 2027.',
@@ -106,6 +107,15 @@ export const ny2027Offer = {
     'New qualifying bookings only. Cannot be combined with other promotions. Subject to availability, scope and commercial confirmation. Applies before applicable taxes. Requires a signed service agreement and the agreed deposit by the stated deadline. Not automatically earned by booking a consultation or submitting an inquiry. Must preserve project profitability and existing commercial approval requirements.',
     'Campaign code: NY2027.',
   ],
+} as const;
+
+export const ny2027OfferMessages = {
+  bookingClosedLabel: 'Booking closed',
+  closedNotice:
+    'The January 15, 2027 consultation booking deadline has passed. New bookings are no longer eligible for the NY2027 offer. If you already booked a consultation or received written confirmation of NY2027 eligibility, your agreed opportunity remains open to complete any remaining booking, signed service agreement and required deposit requirements by January 31, 2027.',
+  closedInquiryLabel: 'Send a general inquiry',
+  closedInquiryNote:
+    'General inquiries are separate from the NY2027 offer and do not reserve or guarantee promotional eligibility.',
 } as const;
 
 export const ny2027Links = {

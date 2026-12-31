@@ -8,6 +8,7 @@ import {
   ny2027Copy,
   ny2027Links,
   ny2027Offer,
+  ny2027OfferMessages,
 } from './ny2027';
 
 describe('Mahnaz 2027 campaign attribution', () => {
@@ -73,6 +74,19 @@ describe('Mahnaz 2027 campaign attribution', () => {
     expect(ny2027Offer.terms.join(' ')).toContain('January 15, 2027');
     expect(ny2027Offer.terms.join(' ')).toContain('January 31, 2027');
     expect(ny2027Offer.terms.join(' ')).toContain('NY2027');
+    expect(ny2027Offer.terms.join(' ')).toContain('Complimentary 25-minute event consultation');
+    expect(ny2027Offer.eligibilitySummary).toContain('Complimentary 25-minute event consultation');
+    expect(ny2027Offer.terms.join(' ')).not.toMatch(/30 minutes|25-minute intro call|discrepancy/i);
+  });
+
+  it('clearly distinguishes general inquiries after booking closes and preserves existing agreed opportunities', () => {
+    expect(ny2027OfferMessages.bookingClosedLabel).toBe('Booking closed');
+    expect(ny2027OfferMessages.closedInquiryLabel).toBe('Send a general inquiry');
+    expect(ny2027OfferMessages.closedNotice).toContain('January 15, 2027');
+    expect(ny2027OfferMessages.closedNotice).toContain('January 31, 2027');
+    expect(ny2027OfferMessages.closedNotice).toContain('already booked');
+    expect(ny2027OfferMessages.closedNotice).toContain('agreed opportunity remains open');
+    expect(ny2027OfferMessages.closedInquiryNote).toContain('separate from the NY2027 offer');
   });
 });
 

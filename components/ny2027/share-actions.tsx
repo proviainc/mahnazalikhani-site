@@ -37,18 +37,16 @@ export function ShareActions({ url, title, text }: ShareActionsProps) {
   }
 
   return (
-    <div className="ny-share">
+    <>
       <button type="button" className="ny-btn ny-btn-secondary" onClick={() => void shareGreeting()}>
         Share This Greeting
       </button>
-      <div className="ny-share-fallback">
-        <button type="button" className="ny-copy-link" onClick={() => void copyLink()}>
-          Copy Link
-        </button>
-        <p className="ny-share-status" aria-live="polite">
-          {status}
-        </p>
-      </div>
-    </div>
+      <button type="button" className="ny-btn ny-btn-secondary ny-copy-link" onClick={() => void copyLink()}>
+        Copy Link
+      </button>
+      <p className="ny-share-status" aria-live="polite">
+        {status}
+      </p>
+    </>
   );
 }

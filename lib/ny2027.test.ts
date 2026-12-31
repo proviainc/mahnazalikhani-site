@@ -77,6 +77,10 @@ describe('Mahnaz 2027 campaign attribution', () => {
     expect(ny2027Offer.terms.join(' ')).toContain('Complimentary 25-minute event consultation');
     expect(ny2027Offer.eligibilitySummary).toContain('Complimentary 25-minute event consultation');
     expect(ny2027Offer.terms.join(' ')).not.toMatch(/30 minutes|25-minute intro call|discrepancy/i);
+    expect(ny2027Offer.offerFigure).toBe('15% OFF');
+    expect(ny2027Offer.offerLabel).toBe('Up to $750 in savings');
+    expect(ny2027Offer.bookingDeadline).toBe('January 15, 2027 (Toronto time).');
+    expect(ny2027Offer.agreementDeadline).toBe('January 31, 2027 (Toronto time).');
   });
 
   it('clearly distinguishes general inquiries after booking closes and preserves existing agreed opportunities', () => {

@@ -14,7 +14,7 @@ import {
 describe('Mahnaz 2027 campaign attribution', () => {
   it('builds the canonical campaign URL and approved OG image URL', () => {
     expect(getNy2027PageUrl()).toBe('https://mahnazalikhani.com/2027/');
-    expect(getNy2027OgImageUrl()).toBe('https://mahnazalikhani.com/uploads/Mahnaz-New-Year-2027-Preview.png');
+    expect(getNy2027OgImageUrl()).toBe('https://mahnazalikhani.com/uploads/Mahnaz-New-Year-2027-Preview.jpg');
     expect(ny2027Copy.heading).toBe('Happy New Year');
     expect(ny2027Copy.headingFa).toBe('سال نو میلادی مبارک');
     expect(ny2027Copy.year).toBe('2027');
